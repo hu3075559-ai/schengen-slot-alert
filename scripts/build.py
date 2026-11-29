@@ -212,6 +212,7 @@ HOME_BODY = """
     <li><a href="/guide/france-tlscontact-how-to-book/">法国申根签证预约 TLScontact 怎么约</a>：先填 France-Visas 表，再到 TLScontact 按领区约号。</li>
     <li><a href="/guide/italy-vfs-how-to-book/">意大利申根签证 VFS 预约流程</a>：C 类走 VFS 意大利签证中心预约，D 类走使领馆 Prenot@mi，别走错入口。</li>
     <li><a href="/guide/schengen-lingqu-huafen/">申根签证领区怎么划分按什么选递交城市</a>：先定主访国、再按常住地找领区，同一领区内按方便与号源选城市。</li>
+    <li><a href="/guide/how-early-to-book/">申根签证预约要提前多久</a>：官方窗口是出行前 6 个月到 15 天，但约号要比递交再往前留。</li>
   </ul>
 </section>
 """
@@ -642,6 +643,71 @@ GUIDE_LINGQU = """
 </article>
 """
 
+GUIDE_HOW_EARLY = """
+<article>
+<h1>申根签证预约要提前多久</h1>
+<p class="lead">先说结论：官方允许的递交窗口是出行前 6 个月到 15 天，但这只是「递交」的时间，不是「预约」的时间。热门领区旺季经常提前数周约满，所以约号这一步要比递交窗口再往前留——经验口径是出行前 45–60 天完成递交，旺季热门国家建议提前 2–3 个月就动手约号。只盯着「最晚 15 天」这条底线规划行程的人，最容易被「约不到号」卡住。</p>
+
+<h2>先分清两个时间：递交窗口和预约等待</h2>
+<p>「提前多久」其实是两个不同的问题，混在一起就会算错账：</p>
+<ul>
+  <li><strong>递交窗口（法定的）</strong>：欧盟《签证法典》第 9 条规定，申根签证申请最早可在出行前 6 个月递交（海员 9 个月），最晚须在出行前 15 天递交。这是向签证中心递交材料的时间，不是约号的时间。</li>
+  <li><strong>预约等待（实际的）</strong>：《签证法典》第 9(2) 条说，预约「原则上」在提出请求后两周内安排——但这是法条里的「原则上」。旺季热门领区的实际等号时间经常超过这个数，预约位本身就是稀缺资源。</li>
+  <li><strong>审理时钟（递交后才开始）</strong>：从递交材料那天起算，通常 15 个自然日出结果，个别情况可延长至 45 天。等号花掉的时间，不算在审理时间里。</li>
+</ul>
+<p>所以正确的时间账是三段相加：<strong>等号时间 ＋ 审理时间 ＋ 取护照与行前缓冲</strong>。只算审理那 15 天，等于漏掉了最不可控的一段。</p>
+
+<h2>按场景建议：提前多久动手</h2>
+<ul>
+  <li><strong>淡季、冷门国家</strong>：出行前 6–8 周启动预约，按经验口径在出行前 45–60 天完成递交，时间比较从容。</li>
+  <li><strong>平季、常规热门国家（法国、德国、意大利、西班牙等）</strong>：出行前 2–3 个月启动预约，热门领区的号通常提前数周就被订完。</li>
+  <li><strong>旺季（寒暑假、国庆、春节前）热门领区</strong>：行程一确定就进系统看号，能约多早就约多早；「提前 6 个月递交」这条上限就是你的武器，越早进入系统，能碰到的新周期开放与加场放号就越多。</li>
+  <li><strong>首次申请、材料复杂、多人同行</strong>：在上面各档的基础上再往前留约两周——首次申请须本人到场录指纹，材料出问题要往返补，时间更经不起挤。</li>
+</ul>
+<p>各国、各城市的紧张程度差别很大，同一国家不同城市的号源也完全不同。先按常住地确认领区（见<a href="/guide/schengen-lingqu-huafen/">领区划分</a>），再看该领区具体城市的号源情况，不要跨领区抢号。</p>
+
+<h2>以出行日倒推的时间表</h2>
+<p>假设出行日是 2027 年 3 月 1 日，按官方口径与经验口径倒推：</p>
+<ul>
+  <li><strong>2026 年 9 月 1 日（出行前 6 个月）</strong>：递交窗口打开。旺季行程从这时起就可以进官方系统约号、递交。</li>
+  <li><strong>2026 年 12 月 1 日前后（出行前约 3 个月）</strong>：热门领区旺季行程应在此时完成约号；再往后拖，号源只会越来越紧。</li>
+  <li><strong>2026 年 12 月 31 日至 2027 年 1 月 15 日（出行前 45–60 天）</strong>：经验口径的递交完成窗口，留给审理（通常 15 天、最长 45 天）与意外足够的余量。</li>
+  <li><strong>2027 年 2 月 14 日（出行前 15 天）</strong>：法定最晚递交日。这是底线，不是计划——卡这一天递交，等于审理稍有延长就赶不上飞机。</li>
+  <li><strong>2027 年 2 月 15 日之后</strong>：递交窗口关闭。个别紧急个案使领馆可酌情允许晚于 15 天递交，但那是例外，不要把行程押在这条例外上。</li>
+</ul>
+
+<h2>太早了会怎样？太晚了怎么办？</h2>
+<ul>
+  <li><strong>太早约不上</strong>：6 个月之前系统不开放递交，提前刷号刷不到是正常的，不是系统故障。各系统按周期开放新的可预约日期，开放当日号相对充足，几天内就会被订完。</li>
+  <li><strong>材料别开太早</strong>：在职证明、银行流水等不少证明材料有时效要求，太早开具可能在递交时过期。正确做法是先约号、再按递交日倒推开证明的时间，材料与约号并行准备。</li>
+  <li><strong>太晚约不到</strong>：先算时间账——按出行日倒推已经逼近最晚递交时间时，即使今天约到号也可能赶不上，这时最稳妥的办法是调整出行日期，把申请窗口拉长。应对办法见<a href="/guide/no-appointment-slots/">预约不到号怎么办</a>。</li>
+  <li><strong>不要为「提前」付费找代抢</strong>：预约名额与申请人信息绑定、不可转让；所谓「代抢包中」「内部放号时刻」多为黄牛话术，买来的号可能因信息不一致被拒收，还附带个人信息泄露风险。放号的真实规律见<a href="/guide/slot-release-time/">放号时间有规律吗</a>。</li>
+</ul>
+
+<section class="card">
+<h2>关键数字（官方口径）</h2>
+<ul class="data">
+  <li>递交窗口：出行前 6 个月 ～ 15 天之间（海员最早 9 个月），欧盟《签证法典》第 9 条。</li>
+  <li>预约安排：原则上在提出请求后两周内（《签证法典》第 9(2) 条），旺季实际等待经常更长。</li>
+  <li>审理时间：通常 15 个自然日，个别情况可延长至 45 天（《签证法典》第 23 条）。</li>
+  <li>签证费：成人 90 欧元 / 6–12 岁 45 欧元 / 6 岁以下免费（2024-06-11 起）。</li>
+  <li>旅行医疗保险保额：不低于 3 万欧元。</li>
+  <li>经验口径：建议在出行前 45–60 天完成递交；旺季热门领区建议提前 2–3 个月动手约号。</li>
+</ul>
+<p class="fine">本页事实来源：欧盟《签证法典》(EC) No 810/2009 第 9 条（递交期限与预约安排）、第 23 条（审理期限）、欧盟委员会内政总司「申根签证申请」说明页（核查日期：2026-11-29）。各国受理安排可能调整，递交前请以目的国使领馆与签证中心官网当期公告为准。%SOURCES%</p>
+</section>
+
+<section class="card">
+<h2>常见问题</h2>
+<div class="faq-item"><h3>申根签证预约最早能提前多久？</h3><p>官方递交窗口最早是出行前 6 个月（海员 9 个月）。预约本身没有统一的最早时点，各系统按周期开放可预约日期；旺季热门领区建议行程一确定就进系统看号，能约多早就约多早。</p></div>
+<div class="faq-item"><h3>最晚什么时候必须递交？</h3><p>最晚须在出行前 15 天递交，这是《签证法典》规定的底线，不是计划。审理通常 15 个自然日、最长可延长至 45 天，卡底线递交等于没有任何容错；经验口径是出行前 45–60 天完成递交。</p></div>
+<div class="faq-item"><h3>旺季提前多久约号比较稳？</h3><p>热门领区旺季（寒暑假、国庆、春节前）建议提前 2–3 个月动手约号，行程一确定就启动。冷门国家或淡季可以放宽到出行前 6–8 周启动，但仍建议按出行前 45–60 天完成递交的经验口径留余量。</p></div>
+<div class="faq-item"><h3>你们的放号提醒是自动实时监控吗？</h3><p>不是。本站目前没有自动实时监控：核查在每个工作日以人工＋半自动方式进行一次，发现新的可预约时段当天发邮件提醒。提醒只能帮你尽早知道，不能保证一定约得上；付费版（更高核查频率）正在筹备中，尚未上线。</p></div>
+</section>
+<p><a href="/guide/appointment-process/">→ 先看预约递交全流程</a> · <a href="/guide/no-appointment-slots/">→ 约不到号时按这五步走</a> · <a href="/#subscribe">→ 回到首页订阅放号提醒</a></p>
+</article>
+"""
+
 
 def article_ld(title, desc, path, date=None):
     d = date or TODAY
@@ -800,6 +866,29 @@ def main():
          GUIDE_LINGQU.replace("%SOURCES%", SOURCES_NOTE) + form_html("guide-lingqu-form"), ogtype="article",
          jsonld=lingqu_ld)
 
+    how_early_faq = [
+        ("申根签证预约最早能提前多久？",
+         "官方递交窗口最早是出行前 6 个月（海员 9 个月）。预约本身没有统一的最早时点，各系统按周期开放可预约日期；旺季热门领区建议行程一确定就进系统看号，能约多早就约多早。"),
+        ("最晚什么时候必须递交？",
+         "最晚须在出行前 15 天递交，这是《签证法典》规定的底线，不是计划。审理通常 15 个自然日、最长可延长至 45 天，卡底线递交等于没有任何容错；经验口径是出行前 45–60 天完成递交。"),
+        ("旺季提前多久约号比较稳？",
+         "热门领区旺季（寒暑假、国庆、春节前）建议提前 2–3 个月动手约号，行程一确定就启动。冷门国家或淡季可以放宽到出行前 6–8 周启动，但仍建议按出行前 45–60 天完成递交的经验口径留余量。"),
+        ("你们的放号提醒是自动实时监控吗？",
+         "不是。本站目前没有自动实时监控：核查在每个工作日以人工＋半自动方式进行一次，发现新的可预约时段当天发邮件提醒。提醒只能帮你尽早知道，不能保证一定约得上。"),
+    ]
+    how_early_ld = {"@context": "https://schema.org", "@graph": [
+        article_ld("申根签证预约要提前多久",
+                   "官方递交窗口是出行前 6 个月到 15 天，但预约位本身还要往前留：经验口径是出行前 45–60 天完成递交，旺季热门领区建议提前 2–3 个月动手约号。",
+                   "/guide/how-early-to-book/", date="2026-11-29"),
+        {"@type": "FAQPage",
+         "mainEntity": [{"@type": "Question", "name": q,
+                         "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in how_early_faq]},
+    ]}
+    page("/guide/how-early-to-book/", "申根签证预约要提前多久 | " + SITE["name"],
+         "申根签证预约要提前多久：官方递交窗口是出行前 6 个月到 15 天，但预约位本身还要往前留——旺季热门领区建议提前 2–3 个月动手，经验口径是出行前 45–60 天完成递交。",
+         GUIDE_HOW_EARLY.replace("%SOURCES%", SOURCES_NOTE) + form_html("guide-how-early-form"), ogtype="article",
+         jsonld=how_early_ld)
+
     faq_items = "\n".join(
         '  <div class="faq-item"><h3>%s</h3><p>%s</p></div>' % (q, a) for q, a in FAQ)
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
@@ -830,6 +919,7 @@ def main():
             ("/guide/france-tlscontact-how-to-book/", "2026-11-19"),
             ("/guide/italy-vfs-how-to-book/", "2026-11-21"),
             ("/guide/schengen-lingqu-huafen/", "2026-11-27"),
+            ("/guide/how-early-to-book/", "2026-11-29"),
             ("/faq/", TODAY), ("/privacy/", TODAY)]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -851,9 +941,10 @@ def main():
                 "- 法国 TLScontact 怎么约: %s/guide/france-tlscontact-how-to-book/\n"
                 "- 意大利 VFS 怎么约: %s/guide/italy-vfs-how-to-book/\n"
                 "- 领区怎么划分、按什么选递交城市: https://schengen-slot-alert.pages.dev/guide/schengen-lingqu-huafen/\n"
+                "- 预约要提前多久: %s/guide/how-early-to-book/\n"
                 "- 常见问题: %s/faq/\n- 隐私说明: %s/privacy/\n"
                 % (SITE["name"], SITE["name_en"], SITE["tagline"], SITE["domain"],
-                   SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"]))
+                   SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"]))
     print("built", len(urls), "pages ->", PUBLIC)
 
 
