@@ -213,6 +213,7 @@ HOME_BODY = """
     <li><a href="/guide/italy-vfs-how-to-book/">意大利申根签证 VFS 预约流程</a>：C 类走 VFS 意大利签证中心预约，D 类走使领馆 Prenot@mi，别走错入口。</li>
     <li><a href="/guide/schengen-lingqu-huafen/">申根签证领区怎么划分按什么选递交城市</a>：先定主访国、再按常住地找领区，同一领区内按方便与号源选城市。</li>
     <li><a href="/guide/how-early-to-book/">申根签证预约要提前多久</a>：官方窗口是出行前 6 个月到 15 天，但约号要比递交再往前留。</li>
+    <li><a href="/guide/submission-day-fingerprints-checklist/">申根签证递交当天流程和录指纹要带什么</a>：提前 15 分钟到、六样东西带齐、十指指纹加数码照片。</li>
   </ul>
 </section>
 """
@@ -708,6 +709,86 @@ GUIDE_HOW_EARLY = """
 </article>
 """
 
+GUIDE_SUBMISSION_DAY = """
+<article>
+<h1>申根签证递交当天流程和录指纹要带什么</h1>
+<p class="lead">先说结论：递交当天就四件事——提前约 15 分钟到、带齐预约确认信＋护照＋申请表＋全套材料原件与复印件、现场交费（没在线付过的话）、录十指指纹加拍一张数码照片。首次申请申根签证必须本人到场；59 个月内录过指纹的申请人，部分情形可免于再次采集（以各国规定为准）。材料缺一件，当天可能白跑一趟：清单务必按目的国官网当期清单逐项打勾，不要凭记忆带，也不要照搬网上旧清单。</p>
+
+<h2>出发前一晚：先对这份清单</h2>
+<p>下面是 VFS Global 与 TLScontact 两家受理机构公开说明里共同要求的东西，具体清单仍以目的国当期清单为准：</p>
+<ul>
+  <li><strong>预约确认信（打印版）</strong>：TLScontact 明确要求打印预约确认信，递交当天要出示；VFS 同样要求带预约确认。手机截图可能不被接受，打印一份最稳妥。</li>
+  <li><strong>护照原件</strong>：有效护照，至少有两页空白页（双面空白）。另按要求准备护照资料页复印件（部分国家要求两份）。</li>
+  <li><strong>打印的签证申请表</strong>：在线填好并打印的申请表，部分国家另有带二维码的条码页（如 2D barcoded sheets），按系统提示打印齐全。</li>
+  <li><strong>全部支撑材料：原件＋复印件</strong>：行程单、机票酒店预订单、旅行医疗保险、在职或资金证明等。原件与复印件都要带，中心会核对原件、收走复印件。</li>
+  <li><strong>照片</strong>：符合要求的证件照片，按目的国清单准备（现场另会拍一张数码照片用于生物信息采集，两者是不同的环节）。</li>
+  <li><strong>缴费凭证（如已在线缴费）</strong>：没在线付过签证费的，现场缴费；服务费同样在中心缴纳，金额以受理机构当期页面为准。</li>
+</ul>
+<p>只带复印件、不带原件，或只带原件、不带复印件，都可能被要求补件甚至改期。出发前把清单打印出来逐项打勾，是最不容易出错的办法。</p>
+
+<h2>当天在中心里的四个环节</h2>
+<ol>
+  <li><strong>到场与安检</strong>：按预约时间提前约 15 分钟到达（VFS 各国页面多为提前 10–15 分钟）。本人必须到场，不能由他人代替递交；只有申请人、陪同未成年子女的家长或监护人可以进入中心。迟到有代价：TLScontact 德国签证中心按德国外交部要求，迟到超过 15 分钟须重新预约。</li>
+  <li><strong>材料核对</strong>：工作人员按目的国清单逐项核对材料是否齐全。材料不齐可能当场被要求补交或改期，所以清单环节不能省。</li>
+  <li><strong>缴费</strong>：签证费成人 90 欧元（2024 年 6 月 11 日起），6–12 岁 45 欧元，6 岁以下免费；另付签证中心服务费，金额以受理机构当期页面为准。没在线付过的在中心缴纳。</li>
+  <li><strong>录指纹与拍照</strong>：采集生物信息（见下一节），完成后材料转交使领馆审理，审理时钟从递交那天开始算。</li>
+</ol>
+
+<h2>录指纹到底怎么录</h2>
+<ul>
+  <li><strong>采什么</strong>：数字指纹扫描仪采集全部十指指纹，同时拍一张数码照片。这就是「生物信息采集」。</li>
+  <li><strong>不用墨水</strong>：数字扫描不用墨水、液体或化学品，不会在皮肤上留痕迹，过程通常只要几分钟。</li>
+  <li><strong>手指要干净</strong>：指尖不要有临时纹身（如 mehndi 海娜）、伤口、结痂或装饰，这些会影响扫描，手指有临时伤口时建议等伤口愈合后再去。</li>
+  <li><strong>拍照要求</strong>：数码照片须露出完整面部，不能戴墨镜或有色眼镜，头发不能遮住眼睛；头巾仅在宗教或医疗原因时允许。</li>
+  <li><strong>没有生物信息，申请不会被处理</strong>：VFS 明确说明，未采集生物信息，签证申请将不予处理。</li>
+</ul>
+
+<h2>谁可以不用到场、谁必须到场</h2>
+<ul>
+  <li><strong>首次申请必须本人到场</strong>：第一次申请申根签证，必须本人到签证中心录指纹。</li>
+  <li><strong>59 个月内录过指纹的</strong>：过去 59 个月内为申根签证采集过指纹的申请人，部分情形可免于再次采集（以各国规定为准）。不确定自己的指纹是否还在系统里时，建议本人到场——如果系统里查不到，会被要求重新到场补采。</li>
+  <li><strong>12 岁以下儿童</strong>：C 类短期签证申请人 12 岁以下免采指纹，但仍需拍面部照片；D 类长期签证 6 岁以下免采指纹。未满 18 岁申请人须由成年人陪同，且陪同人不能是签证中心工作人员。</li>
+  <li><strong>免采指纹的申请人</strong>：经使领馆确认免于生物信息采集的，可由授权代表代为递交，代表须年满 18 岁并携带授权书原件及本人身份证件原件与复印件。</li>
+</ul>
+
+<h2>迟到、错过预约、材料不齐怎么办</h2>
+<ul>
+  <li><strong>迟到</strong>：TLScontact 德国中心明确规定，迟到超过 15 分钟须重新预约；VFS 建议提前 10–15 分钟到。宁可早到，也不要卡点。</li>
+  <li><strong>错过预约</strong>：VFS 规定，错过当天预约后，须在原预约日期 24 小时之后才能重新预约。</li>
+  <li><strong>材料不齐</strong>：可能被要求当场补件，补不上的要改期重约，等于重新排队。热门领区旺季重约可能又要等数周，所以清单环节务必提前做。</li>
+  <li><strong>信息填错</strong>：预约名额与申请人信息绑定、不可转让。预约时用的姓名、护照号等信息要与证件一致，否则可能被拒收。</li>
+</ul>
+
+<h2>递交之后：审理时钟从哪天算</h2>
+<p>材料递交并完成生物信息采集后，申请转交使领馆审理：通常 15 个自然日出结果，个别情况可延长至 45 天。护照可选择到中心自取或快递返还（快递为自费服务）。递交窗口是最早出行前 6 个月、最晚出行前 15 天——但那是底线，不是计划；经验口径是出行前 45–60 天完成递交。完整的时间账见<a href="/guide/how-early-to-book/">预约要提前多久</a>。</p>
+
+<section class="card">
+<h2>关键数字（官方口径）</h2>
+<ul class="data">
+  <li>提前到场：约 15 分钟（VFS 各国页面为 10–15 分钟）。</li>
+  <li>迟到红线：TLScontact 德国中心迟到超 15 分钟须重新预约。</li>
+  <li>错过预约：VFS 规定须在原预约日 24 小时后重新预约。</li>
+  <li>指纹有效期：59 个月内采集过的，部分情形可免再次采集。</li>
+  <li>12 岁以下：C 类签证免采指纹，仅拍面部照片。</li>
+  <li>签证费：成人 90 欧元 / 6–12 岁 45 欧元 / 6 岁以下免费（2024-06-11 起，另付签证中心服务费）。</li>
+  <li>递交窗口：出行前 6 个月 ～ 15 天之间；审理通常 15 天，最长可至 45 天。</li>
+  <li>护照要求：至少两页空白页（双面空白）。</li>
+</ul>
+<p class="fine">本页事实来源：VFS Global「What happens at the Visa Application Centre」页面、TLScontact 德国签证申请流程页面（核查日期：2026-12-01）。各国受理安排与清单可能调整，递交前请以目的国使领馆与签证中心官网当期公告为准。</p>
+</section>
+
+<section class="card">
+<h2>常见问题</h2>
+<div class="faq-item"><h3>申根签证递交当天要带什么？</h3><p>六样东西：打印的预约确认信、护照原件（至少两页空白页）、打印的签证申请表及条码页、全部支撑材料的原件与复印件、符合要求的证件照片、缴费凭证（已在线缴费的话）。没在线缴费的，签证费与服务费在中心现场缴纳。具体清单以目的国当期清单为准。</p></div>
+<div class="faq-item"><h3>录指纹疼吗？要多长时间？</h3><p>不疼。数字扫描仪采集全部十指指纹，不用墨水、不留痕迹，同时拍一张数码照片，整个生物信息采集通常只要几分钟。注意指尖不要有海娜纹身、伤口或装饰，否则可能影响扫描。</p></div>
+<div class="faq-item"><h3>五年前录过指纹，这次还要亲自去吗？</h3><p>59 个月内为申根签证采集过指纹的申请人，部分情形可免于再次采集，以各国规定为准。不确定自己的指纹是否还在系统里时，建议本人到场——如果系统里查不到，会被要求重新到场补采。</p></div>
+<div class="faq-item"><h3>递交当天迟到了怎么办？</h3><p>视受理机构而定：TLScontact 德国中心明确规定迟到超过 15 分钟须重新预约；VFS 规定错过当天预约后须在原预约日 24 小时之后才能重新预约。建议按预约时间提前约 15 分钟到达，不要卡点。</p></div>
+<div class="faq-item"><h3>你们的放号提醒是自动实时监控吗？</h3><p>不是。本站目前没有自动实时监控：核查在每个工作日以人工＋半自动方式进行一次，发现新的可预约时段当天发邮件提醒。提醒只能帮你尽早知道，不能保证一定约得上；付费版（更高核查频率）正在筹备中，尚未上线。</p></div>
+</section>
+<p><a href="/guide/appointment-process/">→ 先看预约递交全流程</a> · <a href="/guide/how-early-to-book/">→ 预约要提前多久</a> · <a href="/#subscribe">→ 回到首页订阅放号提醒</a></p>
+</article>
+"""
+
 
 def article_ld(title, desc, path, date=None):
     d = date or TODAY
@@ -889,6 +970,31 @@ def main():
          GUIDE_HOW_EARLY.replace("%SOURCES%", SOURCES_NOTE) + form_html("guide-how-early-form"), ogtype="article",
          jsonld=how_early_ld)
 
+    sub_day_faq = [
+        ("申根签证递交当天要带什么？",
+         "六样东西：打印的预约确认信、护照原件（至少两页空白页）、打印的签证申请表及条码页、全部支撑材料的原件与复印件、符合要求的证件照片、缴费凭证（已在线缴费的话）。没在线缴费的，签证费与服务费在中心现场缴纳。具体清单以目的国当期清单为准。"),
+        ("录指纹疼吗？要多长时间？",
+         "不疼。数字扫描仪采集全部十指指纹，不用墨水、不留痕迹，同时拍一张数码照片，整个生物信息采集通常只要几分钟。注意指尖不要有海娜纹身、伤口或装饰，否则可能影响扫描。"),
+        ("五年前录过指纹，这次还要亲自去吗？",
+         "59 个月内为申根签证采集过指纹的申请人，部分情形可免于再次采集，以各国规定为准。不确定自己的指纹是否还在系统里时，建议本人到场——如果系统里查不到，会被要求重新到场补采。"),
+        ("递交当天迟到了怎么办？",
+         "视受理机构而定：TLScontact 德国中心明确规定迟到超过 15 分钟须重新预约；VFS 规定错过当天预约后须在原预约日 24 小时之后才能重新预约。建议按预约时间提前约 15 分钟到达，不要卡点。"),
+        ("你们的放号提醒是自动实时监控吗？",
+         "不是。本站目前没有自动实时监控：核查在每个工作日以人工＋半自动方式进行一次，发现新的可预约时段当天发邮件提醒。提醒只能帮你尽早知道，不能保证一定约得上。"),
+    ]
+    sub_day_ld = {"@context": "https://schema.org", "@graph": [
+        article_ld("申根签证递交当天流程和录指纹要带什么",
+                   "递交当天四件事：提前约 15 分钟到、带齐预约确认信＋护照＋申请表＋全套材料原件与复印件、现场交费、录十指指纹加拍数码照片。首次申请必须本人到场。",
+                   "/guide/submission-day-fingerprints-checklist/", date="2026-12-01"),
+        {"@type": "FAQPage",
+         "mainEntity": [{"@type": "Question", "name": q,
+                         "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in sub_day_faq]},
+    ]}
+    page("/guide/submission-day-fingerprints-checklist/", "申根签证递交当天流程和录指纹要带什么 | " + SITE["name"],
+         "申根签证递交当天流程：提前约 15 分钟到签证中心，带齐预约确认信、护照、申请表与全套材料原件复印件，现场交费并录十指指纹加拍数码照片。59 个月内录过指纹的部分情形可免采。",
+         GUIDE_SUBMISSION_DAY + form_html("guide-submission-day-form"), ogtype="article",
+         jsonld=sub_day_ld)
+
     faq_items = "\n".join(
         '  <div class="faq-item"><h3>%s</h3><p>%s</p></div>' % (q, a) for q, a in FAQ)
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
@@ -920,6 +1026,7 @@ def main():
             ("/guide/italy-vfs-how-to-book/", "2026-11-21"),
             ("/guide/schengen-lingqu-huafen/", "2026-11-27"),
             ("/guide/how-early-to-book/", "2026-11-29"),
+            ("/guide/submission-day-fingerprints-checklist/", "2026-12-01"),
             ("/faq/", TODAY), ("/privacy/", TODAY)]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -942,9 +1049,10 @@ def main():
                 "- 意大利 VFS 怎么约: %s/guide/italy-vfs-how-to-book/\n"
                 "- 领区怎么划分、按什么选递交城市: https://schengen-slot-alert.pages.dev/guide/schengen-lingqu-huafen/\n"
                 "- 预约要提前多久: %s/guide/how-early-to-book/\n"
+                "- 递交当天流程和录指纹要带什么: %s/guide/submission-day-fingerprints-checklist/\n"
                 "- 常见问题: %s/faq/\n- 隐私说明: %s/privacy/\n"
                 % (SITE["name"], SITE["name_en"], SITE["tagline"], SITE["domain"],
-                   SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"]))
+                   SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"]))
     print("built", len(urls), "pages ->", PUBLIC)
 
 
