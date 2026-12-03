@@ -214,6 +214,7 @@ HOME_BODY = """
     <li><a href="/guide/schengen-lingqu-huafen/">申根签证领区怎么划分按什么选递交城市</a>：先定主访国、再按常住地找领区，同一领区内按方便与号源选城市。</li>
     <li><a href="/guide/how-early-to-book/">申根签证预约要提前多久</a>：官方窗口是出行前 6 个月到 15 天，但约号要比递交再往前留。</li>
     <li><a href="/guide/submission-day-fingerprints-checklist/">申根签证递交当天流程和录指纹要带什么</a>：提前 15 分钟到、六样东西带齐、十指指纹加数码照片。</li>
+    <li><a href="/guide/schengen-yuyue-manle-neng-kua-lingqu-dijiao-ma/">申根签证预约满了能跨领区递交吗</a>：一般不行，领区是受理资格问题；两条窄例外都要事先书面确认。</li>
   </ul>
 </section>
 """
@@ -457,6 +458,73 @@ GUIDE_RELEASE_TIME = """
 </article>
 """
 
+
+GUIDE_CROSS_JURISDICTION = """
+<article>
+<h1>申根签证预约满了能跨领区递交吗</h1>
+<p class="lead">先说结论：一般不行。申根签证要向主访国（停留时间最长的国家；各国停留天数相同、没有主访国时为最先入境的国家）的使领馆递交，而且须在你常住地所属领区的使领馆或签证中心递交。「另一个领区有号」不是换领区的正当理由，跨领区递交的材料可能被拒收退回，约上了号也白搭。真正能跨领区的只有两条很窄的例外，而且每一条都要事先向对应使领馆书面确认，不能自己判断。</p>
+
+<h2>一、规则是怎么定的：先定国家，再定领区</h2>
+<p>跨不跨领区这个问题，其实是两层规则叠加的结果：</p>
+<ul>
+  <li><strong>先定国家（主访国）</strong>：欧盟《签证法典》(EC) No 810/2009 第 5 条规定，主管的成员国是唯一目的地国；去多个国家时，是停留时间最长（或按行程目的最主要）的国家；如果没有主访国，则是打算最先入境的国家。交错了国家，材料再全也可能被退回。</li>
+  <li><strong>再定领区（常住地）</strong>：同一法典第 6(1) 条规定，申请由主管成员国在「申请人合法居所所在地」有管辖权的领事馆受理。在中国，各国使领馆按省份划分领区，划分依据是你的常住地——长期工作、居住的地方，通常以居住证、在职证明、社保或近 6 个月居住证明等材料证明。护照签发地与常住地不一致时，一般按常住地认定。</li>
+</ul>
+<p>所以「预约满了」解决不了领区问题：领区是受理资格的问题，不是排队顺序的问题。领区划分的完整讲法见<a href="/guide/schengen-lingqu-huafen/">领区怎么划分、按什么选递交城市</a>。</p>
+
+<h2>二、为什么「有号」不能成为跨领区的理由</h2>
+<ul>
+  <li><strong>签证中心按领区收件</strong>：VFS Global、TLScontact、BLS 等受理机构只接收其领区内的申请，跨领区的材料可能在收件环节就被拒收，而不是进了审理才被发现。</li>
+  <li><strong>预约名额与申请人信息绑定</strong>：约号时用的姓名、护照号、常住地信息要与证件一致，领区不符的预约即使约上了，也可能在递交当天被拒收。</li>
+  <li><strong>代价是重新排队</strong>：材料被退回后重新约号，热门领区旺季可能又要等数周；审理时钟（通常 15 个自然日、最长 45 天）不等人，递交窗口是最早出行前 6 个月、最晚出行前 15 天，重约一次就可能撞上底线。</li>
+  <li><strong>签证费不退</strong>：成人签证费 90 欧元（2024 年 6 月 11 日起），另付签证中心服务费；领区选错导致的重递，费用与时间都要重花。</li>
+</ul>
+
+<h2>三、两条很窄的例外：都要事先书面确认</h2>
+<p>《签证法典》确实留了两个口子，但都不是「哪里有号去哪里」的通行证：</p>
+<ul>
+  <li><strong>合法身处非居住地领区且有正当理由（第 6(2) 条）</strong>：申请人在某领事馆辖区内合法身处、但非常住于该辖区时，如果能向该领事馆说明在该地递交的正当理由，领事馆可以受理。例如人在外地出差、探亲期间因突发原因必须就地递交——但「旺季约不到号」本身一般不被视为正当理由，是否接受由该使领馆决定，务必先发邮件问清楚、拿到确认再约号。</li>
+  <li><strong>代表受理安排</strong>：某个申根国在某地没有使领馆、由另一个申根国代表其受理申请，这是国家之间的安排，申请人按代表国的公告走——不是申请人自己挑一个有号的国家去递交。</li>
+</ul>
+<p>除此之外，「朋友在那个城市」「中介说能操作」「先约上再说」都不是例外。不要为抢一个号跨领区：约上了也可能被拒收，损失的是重新排队的几周时间。</p>
+
+<h2>四、约不到号的正确做法（不跨领区）</h2>
+<ul>
+  <li><strong>同一领区内换城市</strong>：同一领区内的多个签证中心通常可以任选，领区内的城市之间可以比较号源、再选离自己近的。这只在同一领区内成立（见<a href="/guide/schengen-lingqu-huafen/">领区划分</a>）。</li>
+  <li><strong>盯三类真实号源</strong>：他人取消或改期回流的零星时段、旺季临时加场批量放号、新周期开放放号。规律在号源的来源，不在某个钟点，见<a href="/guide/slot-release-time/">放号时间有规律吗</a>。</li>
+  <li><strong>算清时间账，行程太紧就改期</strong>：按出行日倒推逼近最晚递交时间时，即使今天约到号也可能赶不上，这时最稳妥的办法是调整出行日期，把申请窗口拉长。应对办法见<a href="/guide/no-appointment-slots/">预约不到号怎么办</a>。</li>
+  <li><strong>自己刷加订阅提醒兜底</strong>：本站对你订阅的「国家＋城市」组合每个工作日人工＋半自动核查一次，发现新的可预约时段当天发邮件提醒。这不是 24 小时实时监控，也不能保证一定约得上；周末与节假日放出的号，可能在下一个工作日才被核查到。</li>
+</ul>
+
+<h2>五、这些说法不要信</h2>
+<ul>
+  <li><strong>代抢跨领区号</strong>：预约名额与申请人信息绑定、不可转让；买来的号可能因信息不一致被签证中心拒收，还附带个人信息泄露风险。</li>
+  <li><strong>付费「内部渠道」「包过领区审核」</strong>：签证中心与使领馆多次提示，预约只通过官方系统进行，除签证费与服务费外不应向第三方付「抢号费」。</li>
+  <li><strong>「先约上，到了再解释」</strong>：领区不符在收件环节就可能被拒收，解释的机会都没有，等于白跑一趟还丢了重新排队的时间。</li>
+</ul>
+
+<section class="card">
+<h2>关键数字（官方口径）</h2>
+<ul class="data">
+  <li>主访国判定：停留最长的国家；无主访国时为最先入境的国家（欧盟《签证法典》第 5 条）。</li>
+  <li>领区依据：常住地（工作/居住地），护照签发地与常住地不一致时一般按近 6 个月居住证明所在地认定（《签证法典》第 6 条）。</li>
+  <li>签证费：成人 90 欧元 / 6–12 岁 45 欧元 / 6 岁以下免费（2024-06-11 起，另付签证中心服务费）。</li>
+  <li>递交窗口：出行前 6 个月 ～ 15 天之间；审理通常 15 天，最长可至 45 天。</li>
+  <li>本站核查频率：每个工作日人工＋半自动核查一次，不是 24 小时实时监控。</li>
+</ul>
+<p class="fine">本页事实来源：欧盟《签证法典》(EC) No 810/2009 第 5 条（主管成员国）、第 6 条（领事管辖权）、葡萄牙外交部签证页面「Competent Member State / Consulate」（核查日期：2026-12-03）。各国受理安排可能调整，递交前请以目的国使领馆与签证中心官网当期公告为准。%SOURCES%</p>
+</section>
+
+<section class="card">
+<h2>常见问题</h2>
+<div class="faq-item"><h3>申根签证预约满了，能去别的领区递交吗？</h3><p>一般不能。申根签证须向主访国的使领馆递交，且须在常住地所属领区递交；跨领区递交可能被签证中心拒收。另一个领区有号不是换领区的正当理由。例外只有两条很窄的口子（合法身处非居住地领区且有正当理由、代表受理安排），都要事先向对应使领馆书面确认。</p></div>
+<div class="faq-item"><h3>我在外地出差，能在出差地递交吗？</h3><p>原则上按常住地递交。《签证法典》第 6(2) 条允许合法身处某领事馆辖区但非常住于该辖区的人，在能说明正当理由时向该领事馆递交，但是否接受由该使领馆决定。务必先发邮件问清楚、拿到确认再约号，不要自己判断。</p></div>
+<div class="faq-item"><h3>同一领区内换个城市约号可以吗？</h3><p>可以。同一领区内的多个签证中心通常可以任选，领区内的城市之间可以比较号源、再选离自己近的。但这只在同一领区内成立，不能为了「哪里有号」跨领区换城市。</p></div>
+<div class="faq-item"><h3>你们的放号提醒是自动实时监控吗？</h3><p>不是。本站目前没有自动实时监控：核查在每个工作日以人工＋半自动方式进行一次，发现新的可预约时段当天发邮件提醒。提醒只能帮你尽早知道，不能保证一定约得上；付费版（更高核查频率）正在筹备中，尚未上线。</p></div>
+</section>
+<p><a href="/guide/schengen-lingqu-huafen/">→ 先看领区怎么划分、按什么选递交城市</a> · <a href="/guide/no-appointment-slots/">→ 约不到号时按这五步走</a> · <a href="/#subscribe">→ 回到首页订阅放号提醒</a></p>
+</article>
+"""
 
 PRIVACY_BODY = """
 <article>
@@ -995,6 +1063,29 @@ def main():
          GUIDE_SUBMISSION_DAY + form_html("guide-submission-day-form"), ogtype="article",
          jsonld=sub_day_ld)
 
+    cross_faq = [
+        ("申根签证预约满了，能去别的领区递交吗？",
+         "一般不能。申根签证须向主访国的使领馆递交，且须在常住地所属领区递交；跨领区递交可能被签证中心拒收。另一个领区有号不是换领区的正当理由。例外只有两条很窄的口子（合法身处非居住地领区且有正当理由、代表受理安排），都要事先向对应使领馆书面确认。"),
+        ("我在外地出差，能在出差地递交吗？",
+         "原则上按常住地递交。《签证法典》第 6(2) 条允许合法身处某领事馆辖区但非常住于该辖区的人，在能说明正当理由时向该领事馆递交，但是否接受由该使领馆决定。务必先发邮件问清楚、拿到确认再约号，不要自己判断。"),
+        ("同一领区内换个城市约号可以吗？",
+         "可以。同一领区内的多个签证中心通常可以任选，领区内的城市之间可以比较号源、再选离自己近的。但这只在同一领区内成立，不能为了「哪里有号」跨领区换城市。"),
+        ("你们的放号提醒是自动实时监控吗？",
+         "不是。本站目前没有自动实时监控：核查在每个工作日以人工＋半自动方式进行一次，发现新的可预约时段当天发邮件提醒。提醒只能帮你尽早知道，不能保证一定约得上。"),
+    ]
+    cross_ld = {"@context": "https://schema.org", "@graph": [
+        article_ld("申根签证预约满了能跨领区递交吗",
+                   "一般不行：申根签证须向主访国使领馆递交，且须在常住地所属领区递交；跨领区递交可能被拒收。两条窄例外（合法身处非居住地领区且有正当理由、代表受理安排）都要事先书面确认。",
+                   "/guide/schengen-yuyue-manle-neng-kua-lingqu-dijiao-ma/", date="2026-12-03"),
+        {"@type": "FAQPage",
+         "mainEntity": [{"@type": "Question", "name": q,
+                         "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in cross_faq]},
+    ]}
+    page("/guide/schengen-yuyue-manle-neng-kua-lingqu-dijiao-ma/", "申根签证预约满了能跨领区递交吗 | " + SITE["name"],
+         "申根签证预约满了能跨领区递交吗：一般不行。须向主访国使领馆递交，且须在常住地所属领区递交；跨领区递交可能被拒收。两条窄例外都要事先向使领馆书面确认。",
+         GUIDE_CROSS_JURISDICTION.replace("%SOURCES%", SOURCES_NOTE) + form_html("guide-cross-jurisdiction-form"), ogtype="article",
+         jsonld=cross_ld)
+
     faq_items = "\n".join(
         '  <div class="faq-item"><h3>%s</h3><p>%s</p></div>' % (q, a) for q, a in FAQ)
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
@@ -1027,6 +1118,7 @@ def main():
             ("/guide/schengen-lingqu-huafen/", "2026-11-27"),
             ("/guide/how-early-to-book/", "2026-11-29"),
             ("/guide/submission-day-fingerprints-checklist/", "2026-12-01"),
+            ("/guide/schengen-yuyue-manle-neng-kua-lingqu-dijiao-ma/", "2026-12-03"),
             ("/faq/", TODAY), ("/privacy/", TODAY)]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -1050,6 +1142,7 @@ def main():
                 "- 领区怎么划分、按什么选递交城市: https://schengen-slot-alert.pages.dev/guide/schengen-lingqu-huafen/\n"
                 "- 预约要提前多久: %s/guide/how-early-to-book/\n"
                 "- 递交当天流程和录指纹要带什么: %s/guide/submission-day-fingerprints-checklist/\n"
+                "- 预约满了能跨领区递交吗: https://schengen-slot-alert.pages.dev/guide/schengen-yuyue-manle-neng-kua-lingqu-dijiao-ma/\n"
                 "- 常见问题: %s/faq/\n- 隐私说明: %s/privacy/\n"
                 % (SITE["name"], SITE["name_en"], SITE["tagline"], SITE["domain"],
                    SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"], SITE["domain"]))
